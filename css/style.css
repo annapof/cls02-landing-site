@@ -729,6 +729,31 @@ ul {
   text-decoration: underline;
 }
 
+.contact__trust {
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0;
+  max-width: 52ch;
+}
+
+.contact__trust h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.contact__trust ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: var(--text-muted);
+}
+
+.contact__trust li {
+  margin-bottom: 6px;
+}
+
 /* ---------- FOOTER ---------- */
 .footer {
   border-top: 1px solid var(--border);
