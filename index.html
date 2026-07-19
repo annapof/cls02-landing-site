@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аналитика и автоматизация для производства</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top">ПРОМ<span>·</span>АНАЛИТИКА</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <div class="nav__links" id="navLinks">
+        <a href="#services">Услуги</a>
+        <a href="#case">Кейс</a>
+        <a href="#about">О специалисте</a>
+        <a href="#audit" class="nav__cta">Экспресс-аудит</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Аналитика и автоматизация для производства</p>
+        <h1>Данные цеха превращаются в решения — за недели, не за кварталы</h1>
+        <p class="hero__lead">Собираю разрозненные Excel-выгрузки и учётные данные в рабочие дашборды. Без дорогих BI-платформ, лицензий и долгих внедрений — один HTML-файл, который открывается в браузере.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Обсудить задачу</a>
+          <a href="#case" class="btn btn--ghost">Смотреть кейс →</a>
+        </div>
+      </div>
+
+      <div class="hero__panel" aria-hidden="true">
+        <div class="panel">
+          <div class="panel__head">
+            <span class="panel__dot panel__dot--live"></span>
+            <span>ЧТО ВХОДИТ В ЭКСПРЕСС-АУДИТ</span>
+          </div>
+          <ul class="panel__rows">
+            <li><span>Смотрю вашу выгрузку</span><strong>Excel, 1С, CSV</strong></li>
+            <li><span>Нахожу 2–3 точки роста</span><strong>Дубли, потери, затраты</strong></li>
+            <li class="panel__row--alert"><span>Возвращаю прототип отчёта</span><strong>HTML / CSV + Markdown</strong></li>
+            <li><span>Честный отказ, если не окупится</span><strong class="status-ok">БЕЗ ДЕНЕГ</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PHOTO CONTEXT -->
+  <section class="photo-context" aria-label="Контекст производства">
+    <div class="photo-context__inner">
+      <img src="images/hero-production.webp" alt="Современный производственный цех: инженер проверяет оборудование" loading="lazy">
+      <p class="photo-context__caption">Реальная производственная среда, где данные рождаются — и где они должны работать.</p>
+    </div>
+  </section>
+
+  <!-- PAINS -->
+  <section class="pains">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Знакомая картина?</p>
+      <h2 class="section-title">Три вещи, которые чаще всего мешают руководству видеть реальную картину</h2>
+
+      <div class="pains__grid">
+        <article class="pain-card">
+          <span class="pain-card__tag">Симптом 01</span>
+          <h3>Отчёт собирают из пяти файлов вручную</h3>
+          <p>Часы уходят на копирование данных — не на анализ.</p>
+        </article>
+
+        <article class="pain-card">
+          <span class="pain-card__tag">Симптом 02</span>
+          <h3>Данные цеха и склада расходятся</h3>
+          <p>Нет единой картины: что купили, что израсходовали, что осталось.</p>
+        </article>
+
+        <article class="pain-card">
+          <span class="pain-card__tag">Симптом 03</span>
+          <h3>Проблемы находят случайно</h3>
+          <p>Аномалии в затратах и простоях всплывают, когда уже поздно.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="eyebrow">Как строится работа</p>
+      <h2 class="section-title">Три стадии, одна цель — управляемые данные без сложных систем</h2>
+
+      <div class="services__list">
+        <article class="stage">
+          <span class="stage__num">01</span>
+          <div>
+            <h3>Аудит</h3>
+            <p>Смотрю на реальные данные, нахожу, где теряется время. Итог — короткий список приоритетов.</p>
+          </div>
+        </article>
+
+        <article class="stage">
+          <span class="stage__num">02</span>
+          <div>
+            <h3>Внедрение</h3>
+            <p>Собираю дашборд под ваши данные: источники, фильтры, аномалии. Один HTML-файл — без сервера и лицензий.</p>
+          </div>
+        </article>
+
+        <article class="stage">
+          <span class="stage__num">03</span>
+          <div>
+            <h3>Сопровождение</h3>
+            <p>Дорабатываю систему вместе с процессами — быстро, без долгих согласований.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE -->
+  <section class="case" id="case">
+    <div class="container">
+      <p class="eyebrow">Кейс</p>
+      <h2 class="section-title">Управление материалами и затратами для производства</h2>
+
+      <div class="case__grid">
+        <div class="case__block">
+          <h4>Задача</h4>
+          <p>Закупки, затраты и остатки сырья — в разных файлах. Сложно быстро понять, на чём экономить, а на чём — нет.</p>
+        </div>
+
+        <div class="case__block">
+          <h4>Решение</h4>
+          <p>Единый аналитический отчёт: закупки по периодам, структура затрат, динамика цен. Всё в одном месте.</p>
+        </div>
+
+        <div class="case__block">
+          <h4>Формат</h4>
+          <p>Markdown-отчёт + CSV-данные. Открывается в любом браузере, легко обновлять.</p>
+        </div>
+      </div>
+
+      <p class="case__note">Кейс описан обезличенно. Цифры и детали — на консультации.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="eyebrow">О специалисте</p>
+      <h2 class="section-title">Производственная аналитика и автоматизация — без посредников</h2>
+      <p>Меня зовут Анна. Работаю аналитиком в производственной компании и сама собираю инструменты, которые облегчают ежедневную работу.</p>
+      <p>Не пишу длинных ТЗ и не привлекаю команду разработчиков. Работаю с вашими реальными данными — такими, какие они есть, а не с идеальным датасетом. Использую Claude Code, Python и Obsidian.</p>
+    </div>
+  </section>
+
+  <!-- WHOM -->
+  <section class="whom" id="whom">
+    <div class="container">
+      <p class="eyebrow">С кем работаю</p>
+      <h2 class="section-title">Производство, а не сервисы</h2>
+
+      <div class="whom__badge">
+        <p><strong>В производстве нельзя взять готовый шаблон</strong> и продать его следующему клиенту — у каждого цеха своя логика. Это сложнее, чем сфера услуг, где решения уже давно типовые. Поэтому мне это интереснее.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="audit">
+    <div class="container">
+      <div class="cta__inner">
+        <div class="cta__body">
+          <p class="eyebrow">Бесплатно, по вашим данным</p>
+          <h2 class="section-title">Экспресс-аудит — не общий созвон, а разбор вашей реальной выгрузки</h2>
+          <p>20 минут разговора ничего не решат — у каждого производства свои узкие места. Присылаете выгрузку данных — получаете конкретные наблюдения, а не общие советы.</p>
+          <p>Быстрый взгляд на свои данные — редкость в производстве. Не нужно быть аналитиком: разбираюсь я.</p>
+        </div>
+        <div class="cta__aside">
+          <p>Смотрю на реальные данные и возвращаюсь с конкретными наблюдениями — не общими рекомендациями.</p>
+          <p>Итог — бесплатный прототип на ваших данных или честный отказ, если решение не окупится.</p>
+          <a href="https://tally.so/r/yPpMBB" target="_blank" class="btn btn--primary">Отправить данные на аудит</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="eyebrow">Обсудить задачу</p>
+      <h2 class="section-title">Опишите, как сейчас устроена отчётность</h2>
+      <p class="contact__lead">Какие данные у вас есть и где теряется время? С этого и начнём.</p>
+
+      <p class="contact__lead">Заполните короткую форму — я свяжусь с вами в течение 1–2 рабочих дней.</p>
+
+      <div class="contact__form">
+        <script src="https://forms.yandex.ru/_static/embed.js"></script>
+        <iframe src="https://forms.yandex.ru/u/6a5ca64849af477dd72475af?iframe=1" frameborder="0" name="ya-form-6a5ca64849af477dd72475af" width="100%" height="600" style="max-width: 100%; border: 1px solid var(--border); border-radius: 8px;"></iframe>
+      </div>
+
+      <p class="contact__note">Отправляя форму, вы соглашаетесь с <a href="privacy.html" target="_blank">Политикой конфиденциальности</a>.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 · Аналитика и автоматизация для производства</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
